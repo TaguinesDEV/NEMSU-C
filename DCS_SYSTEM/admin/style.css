@@ -1,0 +1,162 @@
+/* ===== Admin Dashboard Professional UI Styling ===== */
+
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+    color: #e2e8f0;
+}
+
+/* Main Container */
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.08);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(12px);
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header */
+.container h1 {
+    font-size: 2.4rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #f1f5f9;
+}
+
+.container p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    opacity: 0.8;
+}
+
+/* Navigation Styles */
+.admin-nav ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 0;
+    margin-bottom: 35px;
+}
+
+.admin-nav a {
+    display: block;
+    padding: 14px 20px;
+    text-decoration: none;
+    background: rgba(255, 255, 255, 0.12);
+    color: #f8fafc;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    transition: 0.25s ease;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.admin-nav a:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateX(6px);
+}
+
+.admin-nav a:active {
+    transform: scale(0.98);
+}
+
+/* Glass Card */
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(10px);
+    animation: popIn 0.5s ease;
+}
+
+@keyframes popIn {
+    from { transform: scale(0.97); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+.glass-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #f8fafc;
+}
+
+/* Success Message */
+.success-message {
+    color: #22c55e;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* ==========================
+   TABLE STYLES (Manage Faculty, etc.)
+   ========================== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead tr {
+    background: #4F46E5;
+    color: white;
+    text-align: left;
+}
+
+thead th {
+    padding: 14px;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+tbody tr {
+    border-bottom: 1px solid #f0f0f0;
+    transition: 0.2s;
+}
+
+tbody tr:hover {
+    background: #f5f7ff;
+}
+
+td {
+    padding: 14px;
+    font-size: 14px;
+    color: #333;
+}
+
+td a {
+    color: #4F46E5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
